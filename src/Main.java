@@ -36,6 +36,8 @@ public class Main {
                 }
 
                 apar.payPerMonth(count);
+            }else {
+                System.out.println("мындай дарек жок");
             }
         }
     }
